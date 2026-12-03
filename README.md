@@ -9,7 +9,7 @@ To create and implement a material in Unreal Engine by modifying its Base Color,
 This experiment demonstrates how to create a custom material in Unreal Engine and apply it to a 3D sphere. Various material properties are modified to achieve a golden metallic, reflective, and emissive appearance.
 
 ### Software Requirements
-- Unreal Engine
+- Unreal Engine 5
 - Unreal Engine Material Editor
 
 ### Implementation
@@ -57,8 +57,6 @@ This experiment demonstrates how to create a custom material in Unreal Engine an
 | Roughness | 0.0 | Creates a smooth, reflective surface |
 | Emissive Color | Golden × 3.0 | Produces a self-illuminating effect |
 
-### Output
-
 ### Screenshots
 
 | Golden Metallic Sphere | Material Editor Graph – Metallic |
@@ -71,3 +69,7 @@ This experiment demonstrates how to create a custom material in Unreal Engine an
 ### Result
 
 Successfully implemented a custom golden metallic and emissive material in Unreal Engine by modifying Base Color, Metallic, Roughness, and Emissive properties and applying the material to a 3D sphere.
+
+### License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
